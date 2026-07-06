@@ -1,5 +1,15 @@
+scene.onOverlapTile(SpriteKind.Player, assets.tile`myTile0`, function (sprite, location) {
+    sprites.destroyAllSpritesOfKind(SpriteKind.Enemy)
+    tiles.setCurrentTilemap(tilemap`level 2`)
+    tiles.placeOnRandomTile(mySprite, assets.tile`myTile1`)
+})
 scene.onOverlapTile(SpriteKind.Player, assets.tile`Jumpies`, function (sprite, location) {
     mySprite.vy = -250
+})
+scene.onOverlapTile(SpriteKind.Player, assets.tile`myTile`, function (sprite, location) {
+    sprites.destroyAllSpritesOfKind(SpriteKind.Enemy)
+    tiles.setCurrentTilemap(tilemap`level 2`)
+    tiles.placeOnRandomTile(mySprite, assets.tile`myTile1`)
 })
 scene.onOverlapTile(SpriteKind.Player, assets.tile`Spike`, function (sprite2, location2) {
     if (hasCheckpoint) {
